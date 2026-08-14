@@ -1,0 +1,2 @@
+一个面向小米 HyperOS 的 Xposed 模块，用于扩展控制中心“设置”磁贴的长按功能。
+A Xposed module for Xiaomi HyperOS that extends the Control Center Settings tile's long-press action.
